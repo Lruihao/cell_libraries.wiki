@@ -3,6 +3,7 @@
 
 ## Classes
 * [Cell](Cell)
+* [CellAjax](CellAjax)
 * [Confirm](Cell.Confirm)
 * [Dialog](Cell.Dialog)
 * [Filter](Cell.Filter)
@@ -13,12 +14,13 @@
 * [Tab](Cell.Tab)
 * [Tooltip](Cell.Tooltip)
 * [Uploader](Cell.Uploader)
-* [CellAjax](CellAjax)
+* [Vue](Cell.Vue)
 
 # Cell Demo
 > cell_libraries 方法和組件的使用範例
 
 * [Cell](Demo.Cell)
+* [CellAjax](Demo.CellAjax)
 * [Confirm](Demo.Confirm)
 * [Dialog](Demo.Dialog)
 * [Filter](Demo.Filter)
@@ -29,4 +31,4 @@
 * [Tab](Demo.Tab)
 * [Tooltip](Demo.Tooltip)
 * [Uploader](Demo.Uploader)
-* [CellAjax](Demo.CellAjax)
+* [Vue](Demo.Vue)

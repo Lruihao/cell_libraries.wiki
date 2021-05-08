@@ -12,6 +12,7 @@
 * [Tooltip](Cell.Tooltip)
 * [Uploader](Cell.Uploader)
 * [CellAjax](CellAjax)
+* [Vue](Cell.Vue)
 
 # Cell Demo
 
@@ -27,3 +28,4 @@
 * [Tooltip](Demo.Tooltip)
 * [Uploader](Demo.Uploader)
 * [CellAjax](Demo.CellAjax)
+* [Vue](Demo.Vue)
