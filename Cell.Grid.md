@@ -290,6 +290,21 @@ Type
 
 - [Cell.Grid](Cell.Grid)
 
+#### setItemsDisabled(items) → {[Cell.Grid](Cell.Grid)}
+
+禁用資料列，禁用後不可選中
+
+##### Parameters:
+| Name    | Type         | Description |
+| :-----: | :----------: | :---------: |
+| items   | Array\<Element\> | 要禁用的資料列 |
+
+##### Returns:
+
+Type
+
+- [Cell.Grid](Cell.Grid)
+
 #### setQuery(query) → {[Cell.Grid](Cell.Grid)}
 
 設定查詢
