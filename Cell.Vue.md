@@ -10,3 +10,13 @@ Cell 平台客製化擴充 Vue 構造器，具體選項參考 Vuejs
 * Bootstrap tooltip 渲染
 * $c.setTitle(true)
 * $c.stackSticky();
+
+### Methods
+
+#### initPage(parent<sub>***opt***</sub>)
+Vue Dom 掛載後執行的初始化操作
+
+##### Parameters:
+| Name | Type    | Attributes   | Default | Description |
+| :--: | :-----: | :----------: | :-----: | :---------- |
+| parent | Element\|String | \<optional\> | '.cell-main-container' | CSS Selector or DOM |
