@@ -36,14 +36,14 @@ Cell.Grid
 
 ### Methods
 
-#### addItem(data, top) → {[Cell.Grid](Cell.Grid)}
+#### addItem(data, top<sub>***opt***</sub>) → {[Cell.Grid](Cell.Grid)}
 增加單筆Item
 
 ##### Parameters:
-| Name | Type    | Description |
-| :--: | :-----: | :---------: |
-| data | Object  | 資料        |
-| top  | Boolean | 新增在前面   |
+| Name | Type    | Attributes   | Default | Description |
+| :--: | :-----: | :----------: | :-----: | :---------- |
+| data | Object  |              |         | 資料        |
+| top  | Boolean | \<optional\> | false   | 新增在前面   |
 
 ##### Returns:
 
@@ -51,13 +51,14 @@ Type
 - [Cell.Grid](Cell.Grid)
 
 
-#### addItems(dataset) → {[Cell.Grid](Cell.Grid)}
+#### addItems(dataset, top<sub>***opt***</sub>) → {[Cell.Grid](Cell.Grid)}
 增加多筆item
 
 ##### Parameters:
-| Name    | Type  | Description |
-| :-----: | :---: | :---------: |
-| dataset | Array | 資料集       |
+| Name | Type    | Attributes   | Default | Description |
+| :--: | :-----: | :----------: | :-----: | :---------- |
+| dataset | Object  |           |         | 資料集       |
+| top  | Boolean | \<optional\> | false   | 新增在前面   |
 
 ##### Returns:
 
