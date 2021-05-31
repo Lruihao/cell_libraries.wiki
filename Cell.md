@@ -191,6 +191,20 @@ Cell 已經實體化於 $c，不建議再自己實體化
 
 - Type: [Cell](Cell)
 
+#### getCookie(key) → {Object|String}
+
+Get Cookie
+
+##### Parameters:
+
+| Name     | Type     | Description |
+| ---      | ---      | ---         |
+| key      | String   |             |
+
+##### Returns:
+
+- Type: Object|String
+
 #### getObjects(obj, key, val) → {Object}
 
 取得Obj
