@@ -291,6 +291,21 @@ Type
 
 - [Cell.Grid](Cell.Grid)
 
+#### setItemEnabled(item) → {[Cell.Grid](Cell.Grid)}
+
+啟用資料列
+
+##### Parameters:
+| Name    | Type         | Description |
+| :-----: | :----------: | :---------: |
+| item    | Element      | 要啟用資料列的資料列 |
+
+##### Returns:
+
+Type
+
+- [Cell.Grid](Cell.Grid)
+
 #### setItemsDisabled(items) → {[Cell.Grid](Cell.Grid)}
 
 禁用資料列，禁用後不可選中
