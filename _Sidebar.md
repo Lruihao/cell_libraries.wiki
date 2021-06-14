@@ -29,3 +29,4 @@
 * [Uploader](Demo.Uploader)
 * [CellAjax](Demo.CellAjax)
 * [Vue](Demo.Vue)
+* [Document](Demo.Document)
