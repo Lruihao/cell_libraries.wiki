@@ -3,11 +3,14 @@
 
 ## Standard
 * 幫助文檔基本構成
-  1. **必需**：引用 `cell-document` 組件 `JS&CSS`
-  2. 統一：模組工具列 `cell-toolbar`, 幫助按鈕統一靠右
-  3. 統一：模組標題 `cell-mod-title`, 格式 `{moduleName} {幫助}`
-  4. **必需**：文檔容器 `<div class="cell-document"></div>`
+  1. 引用 `cell-document` 組件 `JS&CSS`
+  2. 幫助按鈕
+     1. 統一放在模組工具列 `cell-toolbar` 中
+     2. Icon：`fad fa-question`
+     3. 靠最右側 (無論右上方有幾個按鈕，幫助按鈕統一在最右側)
+  3. 文檔容器 `<div class="cell-document"></div>`
 * 使用最單純的 HTML 語義化標籤，[常用 HTML 標籤](https://developer.mozilla.org/zh-TW/docs/Web/HTML)，**禁止使用 CSS/Style, 原則上不套用 Bootstrap 的 Class**
+
 ## Usage
 Import required scripts and stylesheets:
 ```html
