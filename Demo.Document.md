@@ -47,7 +47,7 @@ Setup HTML:
   </div>
 </div>
 
-<!--模組標題-->
+<!--模組標題，不寫則由組件生成-->
 <h1 class="cell-mod-title">CRON 幫助</h1>
 
 <!--Step2: '.cell-document' 包裹文檔內容-->
