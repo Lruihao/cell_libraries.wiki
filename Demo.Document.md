@@ -42,7 +42,7 @@ Setup HTML:
   </div>
   <div class="btn-group float-right" role="group" data-toggle="tooltip" title="幫助">
     <a class="btn btn-light disabled">
-      <i class="fad fa-question-circle"></i>
+      <i class="fad fa-question"></i>
     </a>
   </div>
 </div>
